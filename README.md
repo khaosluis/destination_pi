@@ -5,7 +5,7 @@ This is a prediction model that implements the Montecarlo method to simulate "da
 (You must have python installed on your drive in order tu run the code.)
 - Download the repository or git clone https://github.com/khaosluis/destination_pi
 - On the command prompt (cmd), navigate to the repo local diectory and run: pip install -r requirements.txt (it will install the required libraries)
-- In the same directory, run: python -m notebook estimpi_pi_code.ipynb. A new window will open on your browser with the Jupyter Notebook GUI.
+- In the same directory, run: python -m notebook estimpi_pi_code.ipynb (depending on your python version you'll have to enter 'py' instead of 'python'). A new window will open on your browser with the Jupyter Notebook GUI.
 - Once the code is shown, click on the upper menu bar: Run -> Run All Cells.
 - An input field will show, asking for the number of simulations, _M_. You can enter different values every time you run the code, to study the gaussian function and see how the amount of simmulations affects the shape of the curve and the estimator precision.
 - A PDF is also uploaded, that explains the maths and statistics concepts and formulas behind this model. 

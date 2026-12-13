@@ -1,5 +1,5 @@
 # DESTINATION_PI
-This is a prediction model that implements the Montecarlo method to simulate "dart-throwing" for estimating the value of _pi_, taking a circle inscribed into a square and deducing the geometric relationship, then it generates a set of 1000 pseudorandom numbers, _m_, within the boundaries of the square, and do an _M_ number of _m_ simulations to show the mean distribution of the _m_ values. After that, a pair of histograms are shown and further study of the normal distribution function (a.k.a. gaussian function) is done and explained.
+This is a prediction model that implements the Montecarlo method to simulate "dart-throwing" for estimating the value of _pi_, taking a circle inscribed into a square and deducing the geometric relationship, then it generates a set of 1000 pseudorandom numbers, _m_, within the boundaries of the square, and does a _M_ number of _m_ simulations to show the mean distribution of the _m_ values. After that, a pair of histograms are shown and further study of the normal distribution function (a.k.a. gaussian function) is done and explained.
 
 # HOW TO USE THE MODEL
 (You must have python installed on your drive in order tu run the code.)
